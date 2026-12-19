@@ -4,7 +4,7 @@
 
 Turn an SVG signature, logo or sketch into a stroke-by-stroke 3D particle animation with Codex or the CLI. Share **one offline HTML file** or export TypeScript paths for your own Three.js scene.
 
-![Blue particles write Nova, then draw an underline and a star](examples/nova.webp)
+![Blue particles write Miles, then draw an underline and a star](examples/miles.webp)
 
 [Quick start](#quick-start) · [Gallery & prompts](#demos) · [CLI](#cli) · [FAQ](#faq) · [Development](#development)
 
@@ -21,9 +21,9 @@ npx skills add Max-Samson/svg-to-threejs-signature -a codex -p -y
 
 Open Codex in this project and paste this prompt.
 
-> Use `$svg-to-threejs-signature` with the bundled nova.svg. Save a blue particle animation to dist/nova.html in this project. Check stroke order and click-to-replay.
+> Use `$svg-to-threejs-signature` with the bundled miles.svg. Save a blue particle animation to dist/miles.html in this project. Check stroke order and click-to-replay.
 
-Open `dist/nova.html` in a WebGL 2 browser. Move the pointer to scatter particles and click to replay.
+Open `dist/miles.html` in a WebGL 2 browser. Move the pointer to scatter particles and click to replay.
 
 <a id="install"></a>
 
@@ -41,7 +41,7 @@ npx skills add Max-Samson/svg-to-threejs-signature -a codex -g -y
 
 **Ask Codex to install it**
 
-> Install https://github.com/Max-Samson/svg-to-threejs-signature into .agents/skills/svg-to-threejs-signature in this project. Run npm ci --omit=dev there, inspect examples/nova.svg with --inspect and report the stroke count.
+> Install https://github.com/Max-Samson/svg-to-threejs-signature into .agents/skills/svg-to-threejs-signature in this project. Run npm ci --omit=dev there, inspect examples/miles.svg with --inspect and report the stroke count.
 
 **Clone with Git for all projects or just one**
 
@@ -100,12 +100,12 @@ cd svg-to-threejs-signature
 npm ci
 ```
 
-Inspect [nova.svg](examples/nova.svg) first. Expect five strokes, then choose HTML or TypeScript.
+Inspect [miles.svg](examples/miles.svg) first. Expect six strokes, then choose HTML or TypeScript.
 
 ```sh
-npm run generate -- examples/nova.svg --inspect
-npm run generate -- examples/nova.svg --theme blue -o dist/nova.html
-npm run generate -- examples/nova.svg -o dist/nova.ts
+npm run generate -- examples/miles.svg --inspect
+npm run generate -- examples/miles.svg --theme blue -o dist/miles.html
+npm run generate -- examples/miles.svg -o dist/miles.ts
 ```
 
 Import `SIGNATURE_PATHS` from the TS module. Each stroke is an array of centered, uniformly scaled `{ x, y, z }` points with Y pointing up.

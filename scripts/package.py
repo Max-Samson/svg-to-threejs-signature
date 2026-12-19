@@ -14,7 +14,7 @@ FILES = [
     "SKILL.md", "agents/openai.yaml", "LICENSE", "NOTICE",
     "package.json", "package-lock.json", "scripts/generate.mjs",
     "scripts/render-particles.js", "scripts/svg-document.mjs", "scripts/demos.mjs",
-    "examples/nova.svg", "examples/merry-christmas.svg", "examples/orbital-jelly.svg",
+    "examples/miles.svg", "examples/merry-christmas.svg", "examples/orbital-jelly.svg",
 ]
 
 
@@ -49,10 +49,10 @@ def build(work):
     run(skill, "npm", "ci", "--omit=dev", "--ignore-scripts", "--prefer-offline", "--no-audit", "--no-fund")
     project = work / "external project"
     project.mkdir()
-    cli = ("node", skill / "scripts/generate.mjs", skill / "examples/nova.svg")
+    cli = ("node", skill / "scripts/generate.mjs", skill / "examples/miles.svg")
     report = json.loads(run(project, *cli, "--inspect"))
-    run(project, *cli, "-o", "output/nova.ts")
-    paths = (project / "output/nova.ts").read_text(encoding="utf-8")
+    run(project, *cli, "-o", "output/miles.ts")
+    paths = (project / "output/miles.ts").read_text(encoding="utf-8")
     if len(json.loads(paths.split(" = ", 1)[1].rstrip(";\n"))) != report["strokeCount"]:
         raise ValueError("Installed skill exported unexpected stroke count")
 

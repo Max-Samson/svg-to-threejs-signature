@@ -10,7 +10,7 @@ const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-unsa
 const dir = mkdtempSync(join(tmpdir(), 'signature-'));
 try {
   for (const [name, theme, count, strokes] of [
-    ['nova', 'blue', 1200, 5],
+    ['miles', 'blue', 1200, 6],
     ['merry-christmas', 'holiday', 2600, 24],
     ['orbital-jelly', 'aurora', 2400, 21],
   ]) {

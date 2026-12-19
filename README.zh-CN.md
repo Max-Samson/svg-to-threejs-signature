@@ -4,7 +4,7 @@
 
 用 Codex 或命令行把 SVG 签名、Logo 和线稿变成逐笔绘制的 3D 粒子动画。分享一个 **离线 HTML** 即可播放，也可以导出 TypeScript 路径接入自己的 Three.js 场景。
 
-![蓝色粒子逐笔写出 Nova，最后画出下划线和星芒](examples/nova.webp)
+![蓝色粒子逐笔写出 Miles，最后画出下划线和星芒](examples/miles.webp)
 
 [快速开始](#quick-start) · [作品与提示词](#demos) · [命令行](#cli) · [常见问题](#faq) · [开发](#development)
 
@@ -21,9 +21,9 @@ npx skills add Max-Samson/svg-to-threejs-signature -a codex -p -y
 
 在这个项目里打开 Codex，粘贴下面的请求。
 
-> 使用 `$svg-to-threejs-signature` 将自带的 `nova.svg` 转成蓝色粒子动画，保存到当前项目的 dist/nova.html。检查笔顺和点击重播效果。
+> 使用 `$svg-to-threejs-signature` 将自带的 `miles.svg` 转成蓝色粒子动画，保存到当前项目的 dist/miles.html。检查笔顺和点击重播效果。
 
-用支持 WebGL 2 的浏览器直接打开 `dist/nova.html`。移动指针拨开粒子，点击画布重播。
+用支持 WebGL 2 的浏览器直接打开 `dist/miles.html`。移动指针拨开粒子，点击画布重播。
 
 <a id="install"></a>
 
@@ -41,7 +41,7 @@ npx skills add Max-Samson/svg-to-threejs-signature -a codex -g -y
 
 **让 Codex 安装**
 
-> 请从 https://github.com/Max-Samson/svg-to-threejs-signature 安装这个 Skill 到当前项目的 .agents/skills/svg-to-threejs-signature。进入安装目录运行 npm ci --omit=dev，再用 --inspect 检查 examples/nova.svg，告诉我笔画数。
+> 请从 https://github.com/Max-Samson/svg-to-threejs-signature 安装这个 Skill 到当前项目的 .agents/skills/svg-to-threejs-signature。进入安装目录运行 npm ci --omit=dev，再用 --inspect 检查 examples/miles.svg，告诉我笔画数。
 
 **用 Git 克隆到全局或当前项目**
 
@@ -100,12 +100,12 @@ cd svg-to-threejs-signature
 npm ci
 ```
 
-以 [nova.svg](examples/nova.svg) 为例，先检查笔画（预期为 5 笔），再按需导出 HTML 或 TypeScript。
+以 [miles.svg](examples/miles.svg) 为例，先检查笔画（预期为 6 笔），再按需导出 HTML 或 TypeScript。
 
 ```sh
-npm run generate -- examples/nova.svg --inspect
-npm run generate -- examples/nova.svg --theme blue -o dist/nova.html
-npm run generate -- examples/nova.svg -o dist/nova.ts
+npm run generate -- examples/miles.svg --inspect
+npm run generate -- examples/miles.svg --theme blue -o dist/miles.html
+npm run generate -- examples/miles.svg -o dist/miles.ts
 ```
 
 从 TS 模块导入 `SIGNATURE_PATHS`。每笔是一组居中、等比缩放的 `{ x, y, z }` 控制点，Y 轴向上。
