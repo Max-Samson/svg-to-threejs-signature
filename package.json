@@ -1,0 +1,28 @@
+{
+  "name": "svg-to-threejs-signature",
+  "version": "1.0.0",
+  "description": "Turn SVG paths into an offline Three.js particle animation or reusable 3D coordinates.",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "demos": "node scripts/demos.mjs",
+    "test": "node --test",
+    "test:browser": "node scripts/check-browser.mjs",
+    "package": "python3 scripts/package.py",
+    "verify": "npm test && npm run test:browser && npm run package"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "esbuild": "0.28.2",
+    "simplify-js": "1.2.4",
+    "three": "0.182.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

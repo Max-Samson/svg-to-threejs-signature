@@ -1,0 +1,4 @@
+interface:
+  display_name: "SVG to 3D Signature Particles"
+  short_description: "Generate offline Three.js particle animations from SVG paths"
+  default_prompt: "Use $svg-to-threejs-signature to turn my SVG into a standalone 3D particle animation."
